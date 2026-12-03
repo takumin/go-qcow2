@@ -1,6 +1,6 @@
 ---
 packages:
-- name: koalaman/shellcheck@v0.11.0
+- name: koalaman/shellcheck@v0.12.0
   tags:
   - jactionlint
   - shellcheck
