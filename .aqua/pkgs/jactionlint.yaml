@@ -1,5 +1,5 @@
 ---
 packages:
-- name: jdx/jactionlint@v2.7.1
+- name: jdx/jactionlint@v2.7.2
   tags:
   - jactionlint
