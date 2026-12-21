@@ -1,5 +1,5 @@
 ---
 packages:
-- name: jdx/jactionlint@v3.1.0
+- name: jdx/arbitre@v3.1.0
   tags:
   - jactionlint
