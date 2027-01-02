@@ -1,5 +1,5 @@
 ---
 packages:
-- name: k1LoW/octocov@v0.83.5
+- name: k1LoW/octocov@v0.83.6
   tags:
   - octocov
